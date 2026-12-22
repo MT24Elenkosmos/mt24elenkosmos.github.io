@@ -2,11 +2,15 @@
 
 To add a certificate: edit certificates.json (put its PDF, if any, in
 assets/certificates/), then run  python3 tools/build_ethos.py
-It also pictures each new PDF for the viewer (needs pdftoppm and Pillow).
+It also pictures each new PDF for the viewer (needs pdftoppm and Pillow), and
+stamps every page with the current site.css and site.js, so a browser never
+pairs a new page with an old file. Run it after changing either.
 """
+import hashlib
 import io
 import json
 import math
+import re
 import subprocess
 from html import escape
 from pathlib import Path
@@ -78,3 +82,10 @@ groups = json.loads((ROOT / "tools/certificates.json").read_text(encoding="utf-8
 template = (ROOT / "tools/ethos.template").read_text(encoding="utf-8")
 page = template.replace("<!-- certificates -->", "\n\n".join(group(g) for g in groups))
 (ROOT / "ethos/index.html").write_text(page, encoding="utf-8")
+
+for path in ("index.html", "signature/index.html", "ethos/index.html"):
+    text = (ROOT / path).read_text(encoding="utf-8")
+    for name in ("site.css", "site.js"):
+        stamp = hashlib.sha256((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
+        text = re.sub(rf"/assets/{name}[^\"]*", f"/assets/{name}?v={stamp}", text)
+    (ROOT / path).write_text(text, encoding="utf-8")
