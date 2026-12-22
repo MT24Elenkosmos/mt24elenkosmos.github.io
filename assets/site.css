@@ -47,7 +47,7 @@ h2 { font-size: clamp(2.1rem, 4vw, 3.25rem); line-height: 1.08; letter-spacing: 
 .links a, .brand, .go { display: flex; align-items: center; min-height: 44px; }
 .links a { color: var(--muted); }
 .links a:hover { color: var(--text); }
-.links a[aria-current] { color: var(--cyan); }
+.links a[aria-current] { color: var(--cyan); text-decoration: underline; text-underline-offset: 5px; }
 .links.profiles { font-weight: 600; }
 .links.profiles a { color: var(--cyan); }
 .brand img { width: 238px; }
