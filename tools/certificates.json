@@ -1,0 +1,443 @@
+[
+  {
+    "title": "Research Training",
+    "note": "How to design a study, find the gap, use AI responsibly and publish with integrity.",
+    "certificates": [
+      {
+        "title": "Research design",
+        "issuer": "Elsevier Researcher Academy",
+        "meta": "28 Nov 2026, 4 h 50 min",
+        "file": "elsevier-research-design.pdf",
+        "unit": "modules",
+        "parts": [
+          {
+            "title": "Gen AI use in the research workflow",
+            "date": "15 Nov 2026",
+            "file": "elsevier-gen-ai-research-workflow.pdf"
+          },
+          {
+            "title": "How to integrate sex, gender, and intersectional analysis into research",
+            "date": "18 Nov 2026",
+            "file": "elsevier-sex-gender-intersectional-analysis.pdf"
+          },
+          {
+            "title": "How to identify research gaps",
+            "date": "22 Nov 2026",
+            "file": "elsevier-identify-research-gaps.pdf"
+          },
+          {
+            "title": "How to enhance your chances of serendipitous research discovery",
+            "date": "22 Nov 2026",
+            "file": "elsevier-serendipitous-research-discovery.pdf"
+          },
+          {
+            "title": "Using Generative and Agentic AI in the Literature Review",
+            "date": "22 Nov 2026",
+            "file": "elsevier-generative-ai-literature-review.pdf"
+          },
+          {
+            "title": "Beyond bias: applying sex and gender analysis in research",
+            "date": "28 Nov 2026",
+            "file": "elsevier-beyond-bias-sex-and-gender-analysis.pdf"
+          },
+          {
+            "title": "Ethical AI in research: Evaluating tools and applying best practices",
+            "date": "28 Nov 2026",
+            "file": "elsevier-ethical-ai-in-research.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Publication process",
+        "issuer": "Elsevier Researcher Academy",
+        "meta": "29 Nov 2026",
+        "unit": "modules",
+        "parts": [
+          {
+            "title": "Why you can’t afford to ignore publication ethics",
+            "date": "29 Nov 2026",
+            "file": "elsevier-publication-ethics.pdf"
+          },
+          {
+            "title": "Copyright & Content Ownership: Understanding the journal publishing agreement",
+            "date": "29 Nov 2026",
+            "file": "elsevier-copyright-content-ownership.pdf"
+          },
+          {
+            "title": "Demystifying permissions",
+            "date": "29 Nov 2026",
+            "file": "elsevier-demystifying-permissions.pdf"
+          },
+          {
+            "title": "Detecting Image Manipulation: Routines, Tools & Limitations",
+            "date": "29 Nov 2026",
+            "file": "elsevier-detecting-image-manipulation.pdf"
+          }
+        ]
+      },
+      {
+        "title": "AI in Peer Review",
+        "issuer": "Wiley Researcher Academy",
+        "meta": "15 Nov 2026, cert_bdhd4c4t",
+        "file": "wiley-ai-in-peer-review.pdf"
+      },
+      {
+        "title": "A complete guide to the key components of a research article",
+        "issuer": "Wiley Researcher Academy",
+        "meta": "22 Nov 2026, cert_54r35vyc",
+        "file": "wiley-key-components-research-article.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AI, Data & Software Engineering",
+    "note": "The tools behind the apps and the research: mathematics, machine learning, databases and code.",
+    "certificates": [
+      {
+        "title": "AI Engineer Professional",
+        "issuer": "Packt, on Coursera",
+        "meta": "11 Oct 2026",
+        "verify": "https://coursera.org/verify/specialization/LPI5CD8OUH5X",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Foundations of Model Optimization and Deep Learning"
+          },
+          {
+            "title": "Sequence Modeling, Transformers, and Transfer Learning"
+          },
+          {
+            "title": "AI Agents and MLOps for Production-Ready AI"
+          }
+        ]
+      },
+      {
+        "title": "Machine Learning and Deep Learning for Software Engineers",
+        "issuer": "Board Infinity, on Coursera",
+        "meta": "15 Oct 2026",
+        "verify": "https://coursera.org/verify/specialization/WTIDAYV76CJX",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Applied Machine Learning Systems with FastAPI for Developers"
+          },
+          {
+            "title": "Deep Learning: Train Neural Networks and Deploy with Docker"
+          },
+          {
+            "title": "Transformers and NLP: Fine-Tuning Models with Hugging Face"
+          }
+        ]
+      },
+      {
+        "title": "Mathematics for Machine Learning and Data Science",
+        "issuer": "DeepLearning.AI, on Coursera",
+        "meta": "18 Jul 2026",
+        "verify": "https://coursera.org/verify/specialization/40SI5K116XWO",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Linear Algebra for Machine Learning and Data Science"
+          },
+          {
+            "title": "Calculus for Machine Learning and Data Science"
+          },
+          {
+            "title": "Probability & Statistics for Machine Learning & Data Science"
+          }
+        ]
+      },
+      {
+        "title": "IBM Relational Database Administrator with GenAI",
+        "issuer": "IBM, on Coursera",
+        "meta": "10 Oct 2026",
+        "verify": "https://coursera.org/verify/professional-cert/M78VUR6E23AW",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Introduction to Data Engineering"
+          },
+          {
+            "title": "Introduction to Relational Databases (RDBMS)"
+          },
+          {
+            "title": "Python for Data Science, AI & Development"
+          },
+          {
+            "title": "Python Project for Data Engineering"
+          },
+          {
+            "title": "Databases and SQL for Data Science with Python"
+          },
+          {
+            "title": "Hands-on Introduction to Linux Commands and Shell Scripting"
+          },
+          {
+            "title": "ETL and Data Pipelines with Shell, Airflow and Kafka"
+          },
+          {
+            "title": "Data Warehouse Fundamentals"
+          },
+          {
+            "title": "Relational Database Administration (DBA)"
+          },
+          {
+            "title": "Relational Database Administration Capstone Project"
+          },
+          {
+            "title": "Generative AI: Elevate your Data Engineering Career"
+          }
+        ]
+      },
+      {
+        "title": "Google Data Analytics",
+        "issuer": "Google, on Coursera",
+        "meta": "17 Feb 2025",
+        "verify": "https://coursera.org/verify/professional-cert/E6FLHCOE2TGN",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Foundations: Data, Data, Everywhere"
+          },
+          {
+            "title": "Ask Questions to Make Data-Driven Decisions"
+          },
+          {
+            "title": "Prepare Data for Exploration"
+          },
+          {
+            "title": "Process Data from Dirty to Clean"
+          },
+          {
+            "title": "Analyze Data to Answer Questions"
+          },
+          {
+            "title": "Share Data Through the Art of Visualization"
+          },
+          {
+            "title": "Data Analysis with R Programming"
+          },
+          {
+            "title": "Google Data Analytics Capstone: Complete a Case Study"
+          }
+        ]
+      },
+      {
+        "title": "Python for Everybody",
+        "issuer": "University of Michigan, on Coursera",
+        "meta": "24 Jul 2025",
+        "verify": "https://coursera.org/verify/specialization/FBXGM0MZM7SJ",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Programming for Everybody (Getting Started with Python)"
+          },
+          {
+            "title": "Python Data Structures"
+          },
+          {
+            "title": "Using Python to Access Web Data"
+          },
+          {
+            "title": "Using Databases with Python"
+          },
+          {
+            "title": "Capstone: Retrieving, Processing, and Visualizing Data with Python"
+          }
+        ]
+      },
+      {
+        "title": "Software Product Management",
+        "issuer": "University of Alberta, on Coursera",
+        "meta": "20 Dec 2026",
+        "verify": "https://coursera.org/verify/specialization/QTTW1B3RJQ64",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Introduction to Software Product Management"
+          },
+          {
+            "title": "Software Processes and Agile Practices"
+          },
+          {
+            "title": "Client Needs and Software Requirements"
+          },
+          {
+            "title": "Agile Planning for Software Products"
+          },
+          {
+            "title": "Reviews & Metrics for Software Improvements"
+          }
+        ]
+      },
+      {
+        "title": "Program Structure and Algorithms",
+        "issuer": "Northeastern University, on Coursera",
+        "meta": "19 Oct 2026",
+        "unit": "courses",
+        "parts": [
+          {
+            "title": "Program Structure and Algorithms Part 1",
+            "verify": "https://coursera.org/verify/K4Z6RIHCGJ5U"
+          },
+          {
+            "title": "Program Structure and Algorithms Part 2",
+            "verify": "https://coursera.org/verify/0QR5SX1XDZYW"
+          }
+        ]
+      },
+      {
+        "title": "Version Control with Git",
+        "issuer": "Atlassian, on Coursera",
+        "meta": "18 Dec 2025",
+        "verify": "https://coursera.org/verify/HHAEZJFHYTZK"
+      },
+      {
+        "title": "Advance Your Skills in Deep Learning and Neural Networks",
+        "issuer": "LinkedIn Learning, learning path",
+        "meta": "1 Oct 2026, 12 h 19 min",
+        "file": "linkedin-learning-deep-learning-neural-networks.pdf"
+      },
+      {
+        "title": "Advanced NLP with Python for Machine Learning",
+        "issuer": "LinkedIn Learning",
+        "meta": "27 Sep 2026, 1 h 26 min",
+        "file": "linkedin-learning-advanced-nlp-python.pdf"
+      },
+      {
+        "title": "Advanced Power BI: DAX Language, Formulas, and Calculations",
+        "issuer": "LinkedIn Learning",
+        "meta": "25 Sep 2026, 2 h 8 min",
+        "file": "linkedin-learning-advanced-power-bi-dax.pdf"
+      },
+      {
+        "title": "L’essentiel de Power BI",
+        "issuer": "LinkedIn Learning",
+        "meta": "22 Sep 2026, 4 h 50 min",
+        "file": "linkedin-learning-essentiel-power-bi.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Claude Academy",
+    "note": "23 completion badges, grouped by theme. Each one has its own verification page.",
+    "certificates": [
+      {
+        "title": "Building with the Claude platform",
+        "issuer": "Claude Academy",
+        "meta": "API, MCP and cloud",
+        "unit": "badges",
+        "parts": [
+          {
+            "title": "Building with the Claude API",
+            "verify": "https://academy.claude.com/verify/3899dd5c637e22e64ec215a44720ea93"
+          },
+          {
+            "title": "Claude Platform 101",
+            "verify": "https://academy.claude.com/verify/13108e43e80a86d4c101c697ecd5cc0e"
+          },
+          {
+            "title": "Introduction to Model Context Protocol",
+            "verify": "https://academy.claude.com/verify/f2f780442141c5419516132b8ad692a3"
+          },
+          {
+            "title": "Model Context Protocol: Advanced topics",
+            "verify": "https://academy.claude.com/verify/717f1b094a937ec18a1be7a707d43a30"
+          },
+          {
+            "title": "Claude with Amazon Bedrock",
+            "verify": "https://academy.claude.com/verify/163336fc3a8de9fb40f49c244fee9140"
+          },
+          {
+            "title": "Claude with Google Cloud’s Vertex AI",
+            "verify": "https://academy.claude.com/verify/d4e2f49b5fc5895267d7373e39d9a151"
+          }
+        ]
+      },
+      {
+        "title": "Working with Claude and its agents",
+        "issuer": "Claude Academy",
+        "meta": "Claude Code, skills and subagents",
+        "unit": "badges",
+        "parts": [
+          {
+            "title": "Claude 101",
+            "verify": "https://academy.claude.com/verify/70ae24823ed8cf8a694148d60935ce2e"
+          },
+          {
+            "title": "Claude Code 101",
+            "verify": "https://academy.claude.com/verify/ee8458879994f2f03b32a5415787e3d5"
+          },
+          {
+            "title": "Claude Code in action",
+            "verify": "https://academy.claude.com/verify/dd821e5af883d044c1d9ac9695dba0fe"
+          },
+          {
+            "title": "Introduction to subagents",
+            "verify": "https://academy.claude.com/verify/7c2bd78742baa14f021db66d3616117a"
+          },
+          {
+            "title": "Introduction to agent skills",
+            "verify": "https://academy.claude.com/verify/ac34508f4f7427a856a7ee2f8829ad97"
+          },
+          {
+            "title": "Introduction to Claude Cowork",
+            "verify": "https://academy.claude.com/verify/89e85b6e902d01aaa6befcf7375675c9"
+          },
+          {
+            "title": "Building effective human-agent teams (beta)",
+            "verify": "https://academy.claude.com/verify/efbef254aa63f032fb6a5be49a63c9e2"
+          }
+        ]
+      },
+      {
+        "title": "AI Fluency",
+        "issuer": "Claude Academy",
+        "meta": "Using and teaching AI well",
+        "unit": "badges",
+        "parts": [
+          {
+            "title": "AI Fluency: Framework and foundations",
+            "verify": "https://academy.claude.com/verify/39a7f05d719a2351a2f20a55e2059296"
+          },
+          {
+            "title": "AI capabilities and limitations",
+            "verify": "https://academy.claude.com/verify/14fc6a9b26ff25cb581306e1ca191e7c"
+          },
+          {
+            "title": "AI Fluency for builders",
+            "verify": "https://academy.claude.com/verify/f42d5271b678d396f6813bd8e1fdd022"
+          },
+          {
+            "title": "AI Fluency for creative work",
+            "verify": "https://academy.claude.com/verify/cf26ec9d4691d11bcf071b9204597f41"
+          },
+          {
+            "title": "AI Fluency for small businesses",
+            "verify": "https://academy.claude.com/verify/896b7332167000e74cc682b716279125"
+          },
+          {
+            "title": "AI Fluency for nonprofits",
+            "verify": "https://academy.claude.com/verify/679dede8be7830101c129a94244e4cf3"
+          },
+          {
+            "title": "AI Fluency for educators",
+            "verify": "https://academy.claude.com/verify/94b746448980bc69719f506ad0334b4c"
+          },
+          {
+            "title": "AI Fluency for pK–12 educators",
+            "verify": "https://academy.claude.com/verify/5fa13765fd86462241cba4c3af845662"
+          },
+          {
+            "title": "AI Fluency for students",
+            "verify": "https://academy.claude.com/verify/0890efa730b03eacd8ac23422bf8f15a"
+          },
+          {
+            "title": "Teaching AI Fluency",
+            "verify": "https://academy.claude.com/verify/9f85da479d46925724fb9f4f147bd688"
+          }
+        ]
+      }
+    ]
+  }
+]

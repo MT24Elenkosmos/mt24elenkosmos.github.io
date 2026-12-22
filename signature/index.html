@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MT24 Signature: check a signed PDF</title>
+<meta name="description" content="The two digital signatures of MT24, the root certificate behind them, and how to check any PDF that carries them.">
+<link rel="canonical" href="https://mt24elenkosmos.github.io/signature/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MT24 Signature: check a signed PDF">
+<meta property="og:description" content="The two digital signatures of MT24, the root certificate behind them, and how to check any PDF that carries them.">
+<meta property="og:url" content="https://mt24elenkosmos.github.io/signature/">
+<meta property="og:image" content="https://mt24elenkosmos.github.io/assets/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#061127">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/"><img src="/assets/img/lockup.webp" width="720" height="100" alt="MT24 Elenkosmos, home"></a>
+<nav aria-label="Branches">
+<ul class="links">
+<li><a href="https://mt24learning.github.io/knowledge-sprint-series/">Learning</a></li>
+<li><a href="https://mt24learning.github.io/knowledge-sprint-series/lab/">Lab</a></li>
+<li><a href="/#apps">Apps</a></li>
+<li><a href="/signature/" aria-current="page">Signature</a></li>
+<li><a href="/ethos/">Ethos</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section class="wrap signatures">
+<div class="stack">
+<h1>MT24 Signature</h1>
+<p class="lead">A PDF signed here carries one or both of these stamps. The stamp is a picture. The proof is the certificate inside the file, and anyone can check it.</p>
+</div>
+<div class="signers">
+<article class="signer">
+<img src="/assets/img/signature-mohammed-tahri.webp" width="1200" height="400" alt="Signature stamp of Mohammed Tahri, Independent Researcher, with his ORCID, the MT24 mark and the date of signing">
+<div class="stack">
+<h2>Mohammed Tahri</h2>
+<p class="muted">Signs his research and personal documents. Reason shown in the file: “I am the author of this document”.</p>
+<figure class="fingerprint">
+<figcaption>SHA-256, valid until 22&nbsp;Nov&nbsp;2031</figcaption>
+<code><span>6B</span><span>D8</span><span>E1</span><span>E7</span><span>FE</span><span>FD</span><span>13</span><span>02</span><span>7C</span><span>08</span><span>B7</span><span>5D</span><span>0D</span><span>68</span><span>50</span><span>F6</span><span>56</span><span>39</span><span>74</span><span>5D</span><span>57</span><span>FD</span><span>12</span><span>55</span><span>98</span><span>90</span><span>4D</span><span>3F</span><span>35</span><span>4D</span><span>0C</span><span>65</span></code>
+</figure>
+<a class="go" href="https://github.com/MT24Learning/mt24-pki/blob/main/Mohammed-Tahri-2026.crt">Open the certificate</a>
+</div>
+</article>
+<article class="signer">
+<img src="/assets/img/signature-mt24learning.webp" width="1200" height="400" alt="Official digital seal of MT24 Learning, with its logo and the date of signing">
+<div class="stack">
+<h2>MT24Learning</h2>
+<p class="muted">Signs the documents and archives of the learning series. Reason shown in the file: “Issued and certified by MT24Learning”.</p>
+<figure class="fingerprint">
+<figcaption>SHA-256, valid until 22&nbsp;Nov&nbsp;2031</figcaption>
+<code><span>E5</span><span>A2</span><span>EC</span><span>07</span><span>98</span><span>DF</span><span>5C</span><span>7F</span><span>9A</span><span>7B</span><span>12</span><span>D7</span><span>AB</span><span>A8</span><span>AA</span><span>E1</span><span>FD</span><span>2D</span><span>26</span><span>74</span><span>5E</span><span>EA</span><span>0F</span><span>8E</span><span>0B</span><span>ED</span><span>1B</span><span>4E</span><span>87</span><span>40</span><span>E9</span><span>11</span></code>
+</figure>
+<a class="go" href="https://github.com/MT24Learning/mt24-pki/blob/main/MT24Learning-2026.crt">Open the certificate</a>
+</div>
+</article>
+</div>
+<svg class="roots" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M25 0V50H75V0M50 50V100"/></svg>
+<div class="root pair">
+<div class="stack">
+<h2>One root behind both</h2>
+<p class="prose">The MT24 Root CA issued both certificates, and it never signs a document itself. Trust it once, and you can check every signature above.</p>
+<a class="go" href="https://github.com/MT24Learning/mt24-pki/blob/main/MT24-Root-CA.crt">Download the root certificate</a>
+</div>
+<figure class="fingerprint">
+<figcaption>MT24 Root CA, SHA-256, valid until 18&nbsp;Nov&nbsp;2046</figcaption>
+<code><span>57</span><span>52</span><span>89</span><span>AC</span><span>A5</span><span>59</span><span>12</span><span>95</span><span>D6</span><span>3B</span><span>AB</span><span>E7</span><span>52</span><span>94</span><span>F2</span><span>F4</span><span>1B</span><span>47</span><span>9C</span><span>C3</span><span>BA</span><span>E6</span><span>90</span><span>21</span><span>98</span><span>2C</span><span>D8</span><span>85</span><span>42</span><span>D5</span><span>FD</span><span>98</span></code>
+</figure>
+</div>
+</section>
+
+<section class="branch alt">
+<div class="wrap pair" style="align-items: flex-start">
+<div class="stack">
+<h2>Check a signed PDF</h2>
+<ol class="steps">
+<li><strong>Compare the root.</strong> Download it and read its fingerprint. Every character must match the one on this page.
+<pre><code><b>Windows</b>certutil -dump MT24-Root-CA.crt<b>Mac, Linux</b>openssl x509 -in MT24-Root-CA.crt -noout -fingerprint -sha256</code></pre></li>
+<li><strong>Trust it once.</strong> Open the signed PDF in Adobe Acrobat Reader and add MT24 Root CA to your trusted certificates.</li>
+<li><strong>Read the result.</strong> Adobe shows “Signature is VALID”, names the signer, and says the document has not been modified.</li>
+</ol>
+<a class="go" href="https://github.com/MT24Learning/mt24-pki#how-to-verify-a-signed-pdf">Read the full guide</a>
+</div>
+<aside class="stack">
+<h3>Try it on a real document</h3>
+<p class="muted">The archived PDF of Phase 16, Causality &amp; Information Theory, carries both signatures, made on 14 December 2026.</p>
+<a class="go" href="https://doi.org/10.5281/zenodo.25205620">Get it from Zenodo</a>
+<h3>What these signatures are</h3>
+<p class="muted">They show who signed a document and that it has not changed. MT24 runs its own certificate authority, so they are not qualified electronic signatures from an accredited provider. Any revocation notice appears first <a href="https://github.com/MT24Learning/mt24-pki#revocation">on GitHub</a>.</p>
+</aside>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<img src="/assets/img/lockup.webp" width="720" height="100" loading="lazy" alt="">
+<ul class="links">
+<li><a href="https://github.com/MT24Elenkosmos">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/mohammed-tahri24">LinkedIn</a></li>
+<li><a href="https://x.com/MohammedTahri24">X</a></li>
+<li><a href="https://bsky.app/profile/mohammedtahri.bsky.social">Bluesky</a></li>
+<li><a href="mailto:mt24learning.support@gmail.com">Email</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>

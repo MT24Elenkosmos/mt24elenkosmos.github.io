@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Tahri: MT24 Ethos</title>
+<meta name="description" content="Mohammed Tahri, independent researcher in philosophy of science and metascience: research training, engineering certificates and how to verify them.">
+<link rel="canonical" href="https://mt24elenkosmos.github.io/ethos/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohammed Tahri: MT24 Ethos">
+<meta property="og:description" content="The person behind MT24: research training, engineering certificates and how to verify them.">
+<meta property="og:url" content="https://mt24elenkosmos.github.io/ethos/">
+<meta property="og:image" content="https://mt24elenkosmos.github.io/assets/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#061127">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/"><img src="/assets/img/lockup.webp" width="720" height="100" alt="MT24 Elenkosmos, home"></a>
+<nav aria-label="Branches">
+<ul class="links">
+<li><a href="https://mt24learning.github.io/knowledge-sprint-series/">Learning</a></li>
+<li><a href="https://mt24learning.github.io/knowledge-sprint-series/lab/">Lab</a></li>
+<li><a href="/#apps">Apps</a></li>
+<li><a href="/signature/">Signature</a></li>
+<li><a href="/ethos/" aria-current="page">Ethos</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section class="wrap pair" style="padding-block: 64px 72px">
+<img class="portrait" src="/assets/img/portrait.webp" width="960" height="1273" fetchpriority="high" alt="Portrait of Mohammed Tahri in a white coat">
+<div class="stack">
+<h1>Mohammed Tahri</h1>
+<p class="lead">Independent Researcher<br>Philosophy of Science &amp; Metascience</p>
+<p class="motto">Ethos: the character of the one who speaks.</p>
+<p class="prose">MT24 is the signature on everything in this house. This page shows the training behind it, and how to check it.</p>
+<ul class="links profiles">
+<li><a href="https://orcid.org/0009-0000-9113-1687">ORCID</a></li>
+<li><a href="https://zenodo.org/communities/mt24-learning">Zenodo</a></li>
+<li><a href="https://www.linkedin.com/in/mohammed-tahri24">LinkedIn</a></li>
+</ul>
+</div>
+</section>
+
+<!-- certificates -->
+
+<p class="wrap note">These are certificates of completion from online programmes. “Verify” opens the issuer’s own record. “View” shows the certificate itself, where the issuer offers no public check.</p>
+</main>
+
+<dialog id="certificate" closedby="any" aria-labelledby="certificate-title">
+<h1 id="certificate-title"></h1>
+<div class="frame"></div>
+<form method="dialog"><a href="">Open the PDF</a><button autofocus>Close</button></form>
+</dialog>
+
+<footer class="site-footer">
+<div class="wrap">
+<img src="/assets/img/lockup.webp" width="720" height="100" loading="lazy" alt="">
+<ul class="links">
+<li><a href="https://github.com/MT24Elenkosmos">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/mohammed-tahri24">LinkedIn</a></li>
+<li><a href="https://x.com/MohammedTahri24">X</a></li>
+<li><a href="https://bsky.app/profile/mohammedtahri.bsky.social">Bluesky</a></li>
+<li><a href="mailto:mt24learning.support@gmail.com">Email</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>
